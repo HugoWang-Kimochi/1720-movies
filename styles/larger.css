@@ -1,0 +1,63 @@
+@media only screen and (min-width: 40rem) {
+  header,
+  main,
+  nav,
+  footer {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /*********************** NAVIGATION ************************/
+  nav {
+    display: block;
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 10px;
+  }
+
+  nav a {
+    padding: 12px 20px;
+    text-align: center;
+  }
+
+  /*********************** HEADER ************************/
+  header {
+    grid-template-columns: 40px auto;
+  }
+
+  header span {
+    font-size: 1.5rem;
+  }
+
+  /********************** HAMBURGER STUFF ***********************/
+  .hamburger {
+    display: none;
+  }
+}
+
+@media only screen and (min-width: 35rem) {
+  /*********************** MOVIE GRID ************************/
+
+  #showMovies {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media only screen and (min-width: 48rem) {
+  /*********************** MOVIE GRID ************************/
+
+  #showMovies {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media only screen and (min-width: 64rem) {
+  /*********************** MOVIE GRID ************************/
+
+  #showMovies {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}

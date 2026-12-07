@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animated Movies | AniVerse</title>
+
+    <!-- STYLESHEETS -->
+    <link rel="stylesheet" href="styles/normalize.css" />
+    <link rel="stylesheet" href="styles/small.css" />
+    <link rel="stylesheet" href="styles/larger.css" />
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- OPEN GRAPH TAGS -->
+    <meta property="og:title" content="AniVerse | Animated Movies" />
+    <meta
+      property="og:description"
+      content="Explore popular animated movies from Pixar, Disney, DreamWorks, Studio Ghibli, and Sony Pictures Animation."
+    />
+    <meta property="og:image" content="https://hugowang-kimochi.github.io/1720-movies/images/opengraph.jpg" />
+    <meta property="og:url" content="https://hugowang-kimochi.github.io/1720-movies/" />
+    <meta property="og:logo" content="https://hugowang-kimochi.github.io/1720-movies/images/logo.svg" />
+    <meta property="og:type" content="website" />
+
+    <!-- FAV ICON LINKS-->
+    <link rel="icon" type="image/png" href="/1720-movies/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/1720-movies/favicon.svg" />
+    <link rel="shortcut icon" href="/1720-movies/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/1720-movies/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="AniVerse" />
+    <link rel="manifest" href="/1720-movies/site.webmanifest" />
+
+    <!-- SCRIPTS -->
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/year.js" defer></script>
+    <script src="scripts/movies.js" type="module" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <img src="images/logo.svg" alt="Site Logo" width="40" height="40" loading="lazy" />
+      <span>AniVerse Movies</span>
+      <button id="hamburger" class="hamburger" aria-label="Nav Link Button"></button>
+    </header>
+
+    <nav id="navbar">
+      <ul>
+        <li><button id="all" class="active">All Movies</button></li>
+        <li><button id="pixar">Pixar</button></li>
+        <li><button id="disney">Disney</button></li>
+        <li><button id="dreamworks">DreamWorks</button></li>
+        <li><button id="ghibli">Studio Ghibli</button></li>
+        <li><button id="sony">Sony</button></li>
+      </ul>
+    </nav>
+
+    <main>
+      <h1 id="pageTitle">Animated Movies</h1>
+
+      <div id="showMovies"></div>
+
+      <dialog id="popupBox" class="show-stuff">
+        <div></div>
+        <button id="closeButton">Close</button>
+      </dialog>
+    </main>
+
+    <footer>
+      <div class="social">
+        <a href="https://github.com/HugoWang-Kimochi" target="_blank"
+          ><img src="images/icon-github.svg" alt="GitHub Icon" width="16" height="16"
+        /></a>
+
+        <a href="https://www.linkedin.com/in/hugo-wang-6576a442b/" target="_blank"
+          ><img src="images/icon-linkedin.svg" alt="Linked In Icon" width="16" height="16"
+        /></a>
+
+        <a href="https://www.youtube.com/@LofiGirl" target="_blank"
+          ><img src="images/icon-youtube.svg" alt="Youtube Icon" width="16" height="16"
+        /></a>
+
+        <a href="https://www.facebook.com/profile.php?id=100000317223996" target="_blank"
+          ><img src="images/icon-facebook.svg" alt="Facebook Icon" width="16" height="16"
+        /></a>
+      </div>
+      <p>&copy; <span id="currentyear"></span> &bull; Hugo Wang &bull; DWDD1720</p>
+    </footer>
+  </body>
+</html>
